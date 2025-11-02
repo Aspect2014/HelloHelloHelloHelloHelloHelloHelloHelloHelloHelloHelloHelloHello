@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: cursive;
+        }
+        .topnav{
+            overflow: hidden;
+            background-color: black;
+        }
+        .topnav a{
+            float: left;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 20px;
+
+        }
+        .topnav a:hover{
+            background-color: aqua;
+            color: black;
+        }
+        .topnav a.active{
+            background-color: darkgray;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="topnav">
+        <a href="#" class="active">Home</a>
+        <a href="#">About us</a>
+        <a href="#">Gallery</a>
+        <a href="#">contact us</a>
+        
+    </div>
+    <section>
+        <img src="https://i.redd.it/my-white-gaming-pc-dream-build-2024-v0-qrqvynt372jd1.jpg?width=3703&format=pjpg&auto=webp&s=d198216c9c8e0a50e0b38cd24b75c2e16e90d4c3" class="myslides" height="500px" width="800px" alt="">
+          <img src="https://cdn.shopify.com/s/files/1/0624/1940/2937/files/MS_08967_d01b7b20-c596-49bd-af2e-a1803bef2471.webp?v=1741979998" class="myslides" height="500px" width="800px" alt="">
+            <img src="https://www.ibuypower.com/_next/image?url=https%3A%2F%2Fcontent.ibuypower.com%2F%2FImages%2Fen-US%2FCustomPC%2F2025%2FCustom-PCs_Banner-Two_Mobile_2025.png&w=1920&q=75" class="myslides" height="500px" width="800px" alt="">
+              <img src="https://static.cybertron.com/clx/home/pcs-laps-section/custom-gaming-pcs.jpg" class="myslides" height="500px" width="800px" alt="">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/MSI-Gaming-PC_2024-09-30.png/1200px-MSI-Gaming-PC_2024-09-30.png" class="myslides" height="500px" width="800px" alt="">
+    </section>
+    <script>
+        var myindex=0
+        carousel()
+        function carousel(){
+            var i
+            var x=document.getElementsByClassName("myslides");
+            for(i=0;i<x.length;i++){
+                x[i].style.display="none"
+
+
+        }
+        myindex++
+        if(myindex>x.length){myindex=1}
+        x[myindex-1].style.display="block"
+        setTimeout(carousel,3000)
+        }
+
+    </script>
+</body>
+</html>
